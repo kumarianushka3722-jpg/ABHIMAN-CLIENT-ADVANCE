@@ -1,0 +1,2 @@
+* net.minecraft.client.network.ClientPlayerEntity attackingTarget
+* net.minecraft.client.network.ClientPlayerEntity getEyePos()

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "abhiman-anti-cheat",
+  "version": "${version}",
+  "name": "ABHiman Anti-Cheat Client",
+  "description": "Advanced PvP client with Auto Mace and Auto CPvP modules",
+  "authors": ["ABHiman"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/abhiman-anti-cheat/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "com.abhiman.anticheat.ABHimanAntiCheat"
+    ],
+    "client": [
+      "com.abhiman.anticheat.client.ABHimanAntiCheatClient"
+    ]
+  },
+  "mixins": [
+    "abhiman-anti-cheat.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~26.3",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

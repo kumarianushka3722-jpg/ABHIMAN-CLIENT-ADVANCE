@@ -1,0 +1,10 @@
+{
+  "category.abhiman-anti-cheat": "ABHiman Anti-Cheat",
+  "key.abhiman-anti-cheat.category.pvp": "PvP",
+  "key.abhiman-anti-cheat.category.misc": "Misc",
+  "key.abhiman-anti-cheat.module.automacepvp": "Auto Mace PvP",
+  "key.abhiman-anti-cheat.module.autocpvp": "Auto CPvP",
+  "key.abhiman-anti-cheat.keybind.autocpvp": "Auto CPvP Toggle",
+  "config.abhiman-anti-cheat.title": "ABHiman Anti-Cheat Config",
+  "config.abhiman-anti-cheat.done": "Done"
+}
